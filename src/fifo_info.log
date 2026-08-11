@@ -1,0 +1,398 @@
+# vsim -vopt work.top -voptargs="+acc=npr" -assertdebug -l fifo_info.log -coverage -c -do "coverage save -onexit -assert -directive -cvg -codeAll abc.ucdb; run -all; exit" 
+# Start time: 15:57:45 on Aug 10,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim
+# //  Version 10.6c linux Jul 25 2017
+# //
+# //  Copyright 1991-2017 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.fifo_inf(fast)
+# Loading mtiUvm.uvm_pkg
+# Loading work.test_pkg(fast)
+# Loading work.top(fast)
+# Loading work.fifo_inf(fast)
+# Loading work.syn_fifo(fast)
+# Loading work.ram_dp_ar_aw(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading /tools/mentor/questasim_10.6c/questasim/uvm-1.1d/linux/uvm_dpi.so
+# coverage save -onexit -assert -directive -cvg -codeAll abc.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test test1...
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# ------------------------------------------------------------------
+# Name                       Type                        Size  Value
+# ------------------------------------------------------------------
+# uvm_test_top               test1                       -     @472 
+#   env                      environment                 -     @485 
+#     i_ag                   inp_agent                   -     @493 
+#       drv                  my_driver                   -     @726 
+#         rsp_port           uvm_analysis_port           -     @741 
+#         seq_item_port      uvm_seq_item_pull_port      -     @733 
+#       mon                  inp_mon                     -     @610 
+#         ap_in              uvm_analysis_port           -     @751 
+#       seq                  sequencer                   -     @617 
+#         rsp_export         uvm_analysis_export         -     @624 
+#         seq_item_export    uvm_seq_item_pull_imp       -     @718 
+#         arbitration_queue  array                       0     -    
+#         lock_queue         array                       0     -    
+#         num_last_reqs      integral                    32    'd1  
+#         num_last_rsps      integral                    32    'd1  
+#     o_ag                   out_agent                   -     @500 
+#       mon                  out_mon                     -     @766 
+#         ap_out             uvm_analysis_port           -     @774 
+#     scb                    scoreboard                  -     @507 
+#       inp_mon_fifo         uvm_tlm_analysis_fifo #(T)  -     @514 
+#         analysis_export    uvm_analysis_imp            -     @553 
+#         get_ap             uvm_analysis_port           -     @545 
+#         get_peek_export    uvm_get_peek_imp            -     @529 
+#         put_ap             uvm_analysis_port           -     @537 
+#         put_export         uvm_put_imp                 -     @521 
+#       out_mon_fifo         uvm_tlm_analysis_fifo #(T)  -     @561 
+#         analysis_export    uvm_analysis_imp            -     @600 
+#         get_ap             uvm_analysis_port           -     @592 
+#         get_peek_export    uvm_get_peek_imp            -     @576 
+#         put_ap             uvm_analysis_port           -     @584 
+#         put_export         uvm_put_imp                 -     @568 
+# ------------------------------------------------------------------
+# 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 5: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=0 |rd_cs=0 |data_in=0
+# UVM_INFO input_monitor.sv(29) @ 5: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=0 |rd_cs=0 |data_in=0
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 5: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 5: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 5: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=0 |rd_cs=0 |data_in=0 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS NOT EMPTY
+# UVM_INFO scoreboard.sv(32) @ 5: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 15: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=0 |rd_cs=0 |data_in=0
+# UVM_INFO input_monitor.sv(29) @ 15: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=0 |rd_cs=0 |data_in=0
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 15: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=1 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 15: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=1 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 15: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=0 |rd_cs=0 |data_in=0 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 15: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=1 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 25: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=0 |rd_cs=0 |data_in=0
+# UVM_INFO input_monitor.sv(29) @ 25: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=0 |rd_cs=0 |data_in=0
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 25: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=1 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 25: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=1 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 25: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=0 |rd_cs=0 |data_in=0 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 25: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=1 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 35: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=203
+# UVM_INFO input_monitor.sv(29) @ 35: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=203
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 35: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=1 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 35: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=1 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 35: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=203 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 35: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=1 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 45: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=42
+# UVM_INFO input_monitor.sv(29) @ 45: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=42
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 45: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 45: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 45: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=42 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 45: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 55: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=35
+# UVM_INFO input_monitor.sv(29) @ 55: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=35
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 55: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 55: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 55: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=35 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 55: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 65: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=97
+# UVM_INFO input_monitor.sv(29) @ 65: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=97
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 65: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 65: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 65: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=97 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 65: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 75: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=44
+# UVM_INFO input_monitor.sv(29) @ 75: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=44
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 75: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 75: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 75: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=44 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 75: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 85: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=73
+# UVM_INFO input_monitor.sv(29) @ 85: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=73
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 85: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 85: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 85: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=73 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 85: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 95: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=30
+# UVM_INFO input_monitor.sv(29) @ 95: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=30
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 95: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 95: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 95: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=30 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 95: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 105: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=34
+# UVM_INFO input_monitor.sv(29) @ 105: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=34
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 105: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 105: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 105: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=34 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 105: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 115: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=37
+# UVM_INFO input_monitor.sv(29) @ 115: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=37
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 115: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 115: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 115: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=37 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 115: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 125: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=86
+# UVM_INFO input_monitor.sv(29) @ 125: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=86
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 125: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 125: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 125: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=1 | wr_cs=1 | rd_en=0 |rd_cs=0 |data_in=86 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 125: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 135: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=147
+# UVM_INFO input_monitor.sv(29) @ 135: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=147
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 135: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 135: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=0 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 135: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=147 |data_out=0 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 135: uvm_test_top.env.scb [REFERENCE]  data_out=0 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 145: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=254
+# UVM_INFO input_monitor.sv(29) @ 145: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=254
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 145: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=203 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 145: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=203 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 145: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=254 |data_out=203 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 145: uvm_test_top.env.scb [REFERENCE]  data_out=203 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 155: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=57
+# UVM_INFO input_monitor.sv(29) @ 155: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=57
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 155: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=42 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 155: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=42 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 155: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=57 |data_out=42 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 155: uvm_test_top.env.scb [REFERENCE]  data_out=42 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 165: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=137
+# UVM_INFO input_monitor.sv(29) @ 165: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=137
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 165: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=35 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 165: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=35 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 165: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=137 |data_out=35 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 165: uvm_test_top.env.scb [REFERENCE]  data_out=35 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 175: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=239
+# UVM_INFO input_monitor.sv(29) @ 175: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=239
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 175: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=97 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 175: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=97 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 175: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=239 |data_out=97 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 175: uvm_test_top.env.scb [REFERENCE]  data_out=97 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 185: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=87
+# UVM_INFO input_monitor.sv(29) @ 185: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=87
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 185: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=44 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 185: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=44 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 185: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=87 |data_out=44 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 185: uvm_test_top.env.scb [REFERENCE]  data_out=44 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 195: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=96
+# UVM_INFO input_monitor.sv(29) @ 195: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=96
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 195: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=73 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 195: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=73 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 195: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=96 |data_out=73 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 195: uvm_test_top.env.scb [REFERENCE]  data_out=73 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 205: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=67
+# UVM_INFO input_monitor.sv(29) @ 205: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=67
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 205: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=30 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 205: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=30 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 205: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=67 |data_out=30 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 205: uvm_test_top.env.scb [REFERENCE]  data_out=30 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 215: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=59
+# UVM_INFO input_monitor.sv(29) @ 215: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=59
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 215: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=34 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 215: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=34 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 215: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=59 |data_out=34 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 215: uvm_test_top.env.scb [REFERENCE]  data_out=34 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 225: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123
+# UVM_INFO input_monitor.sv(29) @ 225: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 225: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=37 | empty=0 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 225: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=37 | empty=0 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 225: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123 |data_out=37 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 225: uvm_test_top.env.scb [REFERENCE]  data_out=37 | empty=0 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 235: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123
+# UVM_INFO input_monitor.sv(29) @ 235: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 235: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=86 | empty=1 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 235: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=86 | empty=1 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 235: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123 |data_out=86 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 235: uvm_test_top.env.scb [REFERENCE]  data_out=86 | empty=1 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 245: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123
+# UVM_INFO input_monitor.sv(29) @ 245: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 245: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=86 | empty=1 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 245: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=86 | empty=1 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 245: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123 |data_out=86 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 245: uvm_test_top.env.scb [REFERENCE]  data_out=86 | empty=1 | full=0 
+# =====================================================collect_inp_mon========================================================================
+# UVM_INFO input_monitor.sv(43) @ 255: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123
+# UVM_INFO input_monitor.sv(29) @ 255: uvm_test_top.env.i_ag.mon [INP_MON] INP_MON: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123
+# =====================================================collect_data_output_monitor========================================================================
+# UVM_INFO output_monitor.sv(43) @ 255: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=86 | empty=1 | full=0 
+# UVM_INFO output_monitor.sv(29) @ 255: uvm_test_top.env.o_ag.mon [OUT_MON] OUT_MON: data_out=86 | empty=1 | full=0 
+# UVM_INFO scoreboard.sv(29) @ 255: uvm_test_top.env.scb [REFERENCE_MODEL] REF: wr_en=0 | wr_cs=0 | rd_en=1 |rd_cs=1 |data_in=123 |data_out=86 
+# RES is MATCHING
+# FIFO is FULL
+# FIFO IS EMPTY
+# UVM_INFO scoreboard.sv(32) @ 255: uvm_test_top.env.scb [REFERENCE]  data_out=86 | empty=1 | full=0 
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 265: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  161
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [INP_MON]    52
+# [OUT_MON]    52
+# [Questa UVM]     2
+# [REFERENCE]    26
+# [REFERENCE_MODEL]    26
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# ** Note: $finish    : /tools/mentor/questasim_10.6c/questasim/linux/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 265 ns  Iteration: 54  Instance: /top
+# Saving coverage database on exit...
+# End time: 15:57:47 on Aug 10,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
