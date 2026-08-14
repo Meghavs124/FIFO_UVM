@@ -26,7 +26,7 @@ class out_mon extends uvm_monitor;
      rd_data=trans::type_id::create("rd_data");
      forever begin
        collect_data();
-     `uvm_info("OUT_MON", $sformatf("OUT_MON: data_out=%0d | empty=%0d | full=%0d ",rd_data.data_out,rd_data.empty,rd_data.full),UVM_NONE)
+    // `uvm_info("OUT_MON", $sformatf("OUT_MON: data_out=%0d | empty=%0d | full=%0d ",rd_data.data_out,rd_data.empty,rd_data.full),UVM_NONE)
      end
    endtask
 
@@ -39,7 +39,7 @@ class out_mon extends uvm_monitor;
            rd_data.empty=vif.out_mon_cb.empty;
          end
        ap_out.write(rd_data);
-     $display("=====================================================collect_data_output_monitor========================================================================");
+     $display("\n=====================================================collect_data_output_monitor========================================================================\n");
      `uvm_info("OUT_MON", $sformatf("OUT_MON: data_out=%0d | empty=%0d | full=%0d ",rd_data.data_out,rd_data.empty,rd_data.full),UVM_NONE) 
      end
    endtask

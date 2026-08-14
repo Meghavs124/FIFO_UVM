@@ -13,6 +13,9 @@ class scoreboard extends uvm_scoreboard;
    bit [`addr_width-1:0] rd_ptr;
    bit [`addr_width:0]   count;
    bit [`data_width-1:0] expected_data_out; //stores data for next clk cycle
+
+   int match;
+   int mismatch;
    
    function new(string name="scoreboard",uvm_component parent=null);
      super.new(name,parent);
@@ -26,10 +29,12 @@ class scoreboard extends uvm_scoreboard;
        out_mon_fifo.get(out_mon_xn);
 
        reference_model(inp_mon_xn);
+        $display("\n=====================================================ref========================================================================\n\n\n");
       `uvm_info("REFERENCE_MODEL",$sformatf("REF: wr_en=%0d | wr_cs=%0d | rd_en=%0d |rd_cs=%0d |data_in=%0d |data_out=%0d ",inp_mon_xn.wr_en,inp_mon_xn.wr_cs,inp_mon_xn.rd_en,inp_mon_xn.rd_cs,inp_mon_xn.data_in,inp_mon_xn.data_out),UVM_NONE)
        
        check_data(out_mon_xn);
-      `uvm_info("REFERENCE", $sformatf(" data_out=%0d | empty=%0d | full=%0d ",out_mon_xn.data_out,out_mon_xn.empty,out_mon_xn.full),UVM_NONE) 
+        $display("\n=====================================================check========================================================================\n\n\n");
+      `uvm_info("Check_data", $sformatf(" data_out=%0d | empty=%0d | full=%0d ",out_mon_xn.data_out,out_mon_xn.empty,out_mon_xn.full),UVM_NONE) 
      end
    endtask
 
@@ -37,18 +42,15 @@ class scoreboard extends uvm_scoreboard;
 
     task check_data(trans ch);
       begin
-        if(inp_mon_xn.data_out==ch.data_out)
-          $display("RES is MATCHING");
+        if ((inp_mon_xn.data_out == ch.data_out) && (inp_mon_xn.full == ch.full) && (inp_mon_xn.empty== ch.empty)) begin
+           match++;
+           $display("RES IS MATCHING, match=%0d",match);
+         end
         else
-          $display("RES is MISMATCHING");
-        if(inp_mon_xn.full==ch.full)
-          $display("FIFO is FULL");
-        else
-          $display("FIFO IS NOT FULL");
-        if(inp_mon_xn.empty==ch.empty)
-          $display("FIFO IS EMPTY");
-        else
-          $display("FIFO IS NOT EMPTY");
+           begin
+           $display("RES IS MISMATCHING, mismatch=%0d",mismatch);
+           mismatch++;
+        end
       end
     endtask
    
@@ -89,8 +91,9 @@ class scoreboard extends uvm_scoreboard;
 
     // t.full=(count==`depth);
     // t.empty=(count==0);
-  
      end
+     $display("\n============\n");
+    $display("Memory fifo=%p",mem);
    endtask
 
   virtual task validate_output();

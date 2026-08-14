@@ -37,8 +37,12 @@ class test1 extends test;
 
 `uvm_component_utils(test1)
 
-my_sequence s1;
-seq1 s2;
+seq1 s1;
+seq2 s2;
+seq3 s3;
+seq4 s4;
+seq5 s5;
+seq6 s6;
 
 function new(string name="test1",uvm_component parent=null);
 	super.new(name,parent);
@@ -50,12 +54,20 @@ endfunction
 
 task run_phase(uvm_phase phase);
 phase.raise_objection(this);
-s1=my_sequence::type_id::create("s1");
-s2=seq1::type_id::create("s2");
+s1=seq1::type_id::create("s1");
+s2=seq2::type_id::create("s2");
+s3=seq3::type_id::create("s3");
+s4=seq4::type_id::create("s4");
+s5=seq5::type_id::create("s5");
+s6=seq6::type_id::create("s6");
 //fork 
-s1.start(env.i_ag.seqr);
+//s1.start(env.i_ag.seqr);
 #10;
-s2.start(env.i_ag.seqr);
+//s2.start(env.i_ag.seqr);
+s3.start(env.i_ag.seqr);
+s4.start(env.i_ag.seqr);
+s5.start(env.i_ag.seqr);
+s6.start(env.i_ag.seqr);
 //sjoin
 #50;
 phase.drop_objection(this);

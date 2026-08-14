@@ -26,7 +26,7 @@ class inp_mon extends uvm_monitor;
     forever 
     begin
       collect_inp_mon();
-      `uvm_info("INP_MON", $sformatf("INP_MON: wr_en=%0d | wr_cs=%0d | rd_en=%0d |rd_cs=%0d |data_in=%0d",drv2mon.wr_en,drv2mon.wr_cs,drv2mon.rd_en,drv2mon.rd_cs,drv2mon.data_in),UVM_NONE)
+   //   `uvm_info("INP_MON", $sformatf("INP_MON: wr_en=%0d | wr_cs=%0d | rd_en=%0d |rd_cs=%0d |data_in=%0d",drv2mon.wr_en,drv2mon.wr_cs,drv2mon.rd_en,drv2mon.rd_cs,drv2mon.data_in),UVM_NONE)
     end
   endtask
 
@@ -39,7 +39,7 @@ class inp_mon extends uvm_monitor;
     drv2mon.rd_en= vif.inp_mon_cb.rd_en;
     drv2mon.data_in= vif.inp_mon_cb.data_in;
     ap_in.write(drv2mon);
-    $display("=====================================================collect_inp_mon========================================================================");
+    $display("\n=====================================================collect_inp_mon========================================================================\n");
     `uvm_info("INP_MON", $sformatf("INP_MON: wr_en=%0d | wr_cs=%0d | rd_en=%0d |rd_cs=%0d |data_in=%0d",drv2mon.wr_en,drv2mon.wr_cs,drv2mon.rd_en,drv2mon.rd_cs,drv2mon.data_in),UVM_NONE)
    end
   endtask

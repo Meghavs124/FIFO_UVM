@@ -35,8 +35,8 @@ reg  [ADDR_WIDTH  :0] status_cnt;
 reg  [DATA_WIDTH-1:0] data_out ;
 wire [DATA_WIDTH-1:0] data_ram ;
 
-assign full  = (status_cnt === RAM_DEPTH);
-assign empty = (status_cnt === 0);
+assign full  = (status_cnt == RAM_DEPTH);
+assign empty = (status_cnt == 0);
 
 //-----------Internal write/read qualifiers-------
 // Only allow a pointer/counter update when the operation

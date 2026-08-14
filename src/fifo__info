@@ -1,0 +1,7 @@
+QuestaSim vlog 10.6c Compiler 2017.07 Jul 25 2017
+Start time: 22:46:37 on Aug 13,2026
+vlog -sv "+acc" "+cover" "+fcover" -l fifo__info log_interface.sv test_pkg.sv top.sv ram_dp_ar_aw.sv sync_fifo.sv 
+** Error: (vlog-7) Failed to open design unit file "log_interface.sv" in read mode.
+No such file or directory. (errno = ENOENT)
+End time: 22:46:37 on Aug 13,2026, Elapsed time: 0:00:00
+Errors: 1, Warnings: 0
