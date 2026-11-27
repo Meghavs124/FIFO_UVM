@@ -3,6 +3,7 @@ class inp_mon extends uvm_monitor;
 
    fifo_config m_conf;
    virtual fifo_inf.INP_MON vif;
+  // virtual fifo_inf vif;
    uvm_analysis_port #(trans) ap_in;
    trans drv2mon;
 

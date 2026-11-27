@@ -1,8 +1,10 @@
-class my_driver extends uvm_driver;
+class my_driver extends uvm_driver #(trans);
   `uvm_component_utils(my_driver);
 
   fifo_config m_conf;
   virtual fifo_inf.INP_DRV vif;
+
+  //trans req;
 
   function new(string name="my_driver", uvm_component parent=null);
     super.new(name,parent);

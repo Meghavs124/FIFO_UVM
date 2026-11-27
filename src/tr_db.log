@@ -1,0 +1,8 @@
+  CREATE_STREAM @10 {NAME:s3 T:Transactions SCOPE:uvm_test_top.env.i_ag.seq STREAM:822}
+  CREATE_STREAM @2575 {NAME:s4 T:Transactions SCOPE:uvm_test_top.env.i_ag.seq STREAM:2888}
+  CREATE_STREAM @2625 {NAME:s5 T:Transactions SCOPE:uvm_test_top.env.i_ag.seq STREAM:2936}
+  CREATE_STREAM @5185 {NAME:s6 T:Transactions SCOPE:uvm_test_top.env.i_ag.seq STREAM:4992}
+  CREATE_STREAM @10 {NAME:s3 T:Transactions SCOPE:uvm_test_top.env.i_ag.seq STREAM:824}
+  CREATE_STREAM @2575 {NAME:s4 T:Transactions SCOPE:uvm_test_top.env.i_ag.seq STREAM:3404}
+  CREATE_STREAM @2625 {NAME:s5 T:Transactions SCOPE:uvm_test_top.env.i_ag.seq STREAM:3462}
+  CREATE_STREAM @5185 {NAME:s6 T:Transactions SCOPE:uvm_test_top.env.i_ag.seq STREAM:6030}

@@ -1,6 +1,7 @@
 //`include "ram_dp_ar_aw.sv"
 //`include "sync_fifo.sv"
 
+`include "interface.sv"
 module top();
   import uvm_pkg::*;
   import test_pkg::*;
